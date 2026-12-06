@@ -186,7 +186,7 @@ struct PaintCanvas: UIViewRepresentable { let session: PaintingSession }
   höher aufgelöst, damit sie beim Zoomen nicht verpixeln.
 - **Eingabe:** Stift (`touch.type == .pencil`) malt. Finger malen **nicht**:
   ein Finger verschiebt, zwei zoomen und drehen (Scroll-/Zoom-Verhalten wie `UIScrollView`,
-  0.5×–12×). Damit ist Handballen-Malen ausgeschlossen. **Fallback:** Solange
+  0.5×–32×). Damit ist Handballen-Malen ausgeschlossen. **Fallback:** Solange
   noch nie ein Stift erkannt wurde, malt ein Finger (für Geräte ohne Stift und
   für App Review); sobald ein Stift malt, gilt Stift-malt/Finger-navigiert.
 - **Verschieben-Grenze:** Jeder Bildrand lässt sich bis in die Bildschirmmitte

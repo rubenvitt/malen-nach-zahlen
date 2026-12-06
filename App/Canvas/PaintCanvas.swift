@@ -38,7 +38,7 @@ final class PaintCanvasView: UIView, UIScrollViewDelegate, UIGestureRecognizerDe
     private var retiredDetail: [CALayer] = []
     private var detailJobs = 0
     private static let detailTilePixels = 256        // output pixels per side of a sharp tile
-    private static let maxDetailScale = 8
+    private static let maxDetailScale = 16
     private let strokeRecognizer = StrokeRecognizer()
     private let rotationRecognizer = UIRotationGestureRecognizer()
     private var fitScale: CGFloat = 1
@@ -50,6 +50,8 @@ final class PaintCanvasView: UIView, UIScrollViewDelegate, UIGestureRecognizerDe
     private static let rotationThreshold: CGFloat = .pi / 24          // 7.5°
     private static let rotationSnap: CGFloat = .pi / 30               // within 6° of 0/90/180/270
 
+    private static let maxZoom: CGFloat = 32       // closest zoom, relative to the whole picture on screen
+    private static let focusZoom: CGFloat = 12     // closest zoom when jumping to a field
     private static let paintTile = 128               // paint pixels per tile layer
     private static let pencilSeenKey = "canvas.pencilSeen"
     private var pencilSeen = UserDefaults.standard.bool(forKey: PaintCanvasView.pencilSeenKey) {
@@ -141,7 +143,7 @@ final class PaintCanvasView: UIView, UIScrollViewDelegate, UIGestureRecognizerDe
         let w = CGFloat(session.template.width), h = CGFloat(session.template.height)
         fitScale = min(bounds.width / w, bounds.height / h) * 0.95
         scrollView.minimumZoomScale = fitScale * 0.5
-        scrollView.maximumZoomScale = fitScale * 12
+        scrollView.maximumZoomScale = fitScale * Self.maxZoom
         let screen = traitCollection.displayScale
         for case let tiled as TemplateTiledLayer in content.layer.sublayers ?? [] {
             tiled.contentsScale = screen
@@ -175,11 +177,13 @@ final class PaintCanvasView: UIView, UIScrollViewDelegate, UIGestureRecognizerDe
         guard !r.isEmpty, bounds.width > 0, bounds.height > 0 else { return }
         freezeRunningAnimation()
         let rect = CGRect(x: r.x0, y: r.y0, width: r.x1 - r.x0, height: r.y1 - r.y0)
-        // The field takes up about a third of the screen; tiny fields stop at the closest zoom.
+        // The field takes up about a third of the screen; tiny fields stop at `focusZoom`, well short
+        // of the closest zoom, so the jump never loses all sense of where on the picture it went.
         let pad = max(rect.width, rect.height) + 8
         let target = rect.insetBy(dx: -pad, dy: -pad)
         let wanted = min(bounds.width / target.width, bounds.height / target.height)
-        let scale = min(max(wanted, min(fitScale, scrollView.maximumZoomScale)), scrollView.maximumZoomScale)
+        let closest = min(fitScale * Self.focusZoom, scrollView.maximumZoomScale)
+        let scale = min(max(wanted, min(fitScale, closest)), closest)
         let size = scrollView.bounds.size
         let offset = CGPoint(x: rect.midX * scale - size.width / 2, y: rect.midY * scale - size.height / 2)
         isAtFit = false
