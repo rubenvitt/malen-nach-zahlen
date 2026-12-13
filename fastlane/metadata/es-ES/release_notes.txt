@@ -1,10 +1,5 @@
-- Seis herramientas: lápiz de color, pincel, tiza, aerógrafo, además de sombra y luz, que oscurecen o aclaran la pintura según la presión del lápiz
-- Tamaño del pincel ajustable sin saltos
-- Modo zen: oculta los controles, una barra discreta mantiene a mano herramienta, tamaño y color
-- Los colores terminados desaparecen de la barra de colores
-- La pintura se ve nítida incluso con mucho zoom
-- Ya no quedan bordes blancos al pintar encima de otro color
-- 68 imágenes nuevas en 10 colecciones temáticas
-- Los bordes ahora son líneas suaves y curvas
-- Pintura libre: pinta donde quieras, incluso sobre zonas terminadas con otro color
-- Ya nada se rellena solo, cada zona queda tal como la pintas
+- Goma: quita la pintura otra vez, hasta el papel
+- Buscar zona sin pintar: un botón salta a la siguiente zona que aún no está terminada
+- Más zoom: hasta 32× en lugar de 12×
+- 31 dibujos nuevos en cuatro colecciones nuevas: Paisajes, Estaciones, Costas y playas y Vida en el campo
+- 7 ramos de flores nuevos en Botánica

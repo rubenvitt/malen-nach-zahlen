@@ -1,10 +1,5 @@
-- Six tools: colored pencil, brush, chalk, airbrush, plus shadow and light that darken or brighten existing paint depending on pencil pressure
-- Smoothly adjustable brush size
-- Zen mode: hide the controls, a quiet bar keeps tool, size and color at hand
-- Finished colors disappear from the color bar
-- Paint stays crisp even when zoomed in close
-- No more white edges when painting over a color
-- 68 new pictures in 10 themed collections
-- Borders are now smooth, flowing lines
-- Free painting: paint anywhere, even over finished fields with another color
-- Nothing fills itself in anymore, every field stays exactly as you paint it
+- Eraser: take paint away again, right down to the paper
+- Find unpainted area: one button jumps to the next area that isn't finished yet
+- Zoom in closer: up to 32× instead of 12×
+- 31 new pictures in four new collections: Landscapes, Seasons, Coasts & Beaches and Countryside
+- 7 new bouquets in Botanicals
