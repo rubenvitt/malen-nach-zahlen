@@ -1,10 +1,5 @@
-- Sechs Werkzeuge: Buntstift, Pinsel, Kreide, Airbrush sowie Schatten und Licht, die vorhandene Farbe je nach Stiftdruck abdunkeln oder aufhellen
-- Pinselgröße stufenlos einstellbar
-- Zen-Modus: Bedienelemente ausblenden, eine leise Leiste hält Werkzeug, Größe und Farbe bereit
-- Fertige Farben verschwinden aus der Farbleiste
-- Farbe bleibt auch nah herangezoomt gestochen scharf
-- Keine weißen Ränder mehr beim Übermalen
-- 68 neue Motive in 10 Themenreihen
-- Ränder sind jetzt glatte, geschwungene Linien
-- Freies Malen: Du kannst überall malen, auch mit einer anderen Farbe über fertige Felder
-- Nichts füllt sich mehr von selbst, jedes Feld bleibt so, wie du es malst
+- Radiergummi: Nimm Farbe wieder weg, bis aufs Papier
+- Offenes Feld finden: Ein Knopf springt zum nächsten Feld, das noch nicht fertig ist
+- Näher heranzoomen: bis 32-fach statt 12-fach
+- 31 neue Motive in vier neuen Themenpaketen: Landschaften, Jahreszeiten, Küsten & Strände und Landleben
+- 7 neue Blumensträuße in Botanik
