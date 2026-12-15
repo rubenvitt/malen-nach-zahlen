@@ -1,5 +1,1 @@
-- Gum: haal verf weer weg, tot op het papier
-- Open vlak zoeken: één knop springt naar het volgende vlak dat nog niet af is
-- Verder inzoomen: tot 32× in plaats van 12×
-- 31 nieuwe afbeeldingen in vier nieuwe pakketten: Landschappen, Seizoenen, Kusten & stranden en Platteland
-- 7 nieuwe boeketten in Botanisch
+- 4 nieuwe afbeeldingen in het pakket Knusse winter: Sneeuwbol, Kaneelbroodjes, Koffiehoekje en Winterbakkerij

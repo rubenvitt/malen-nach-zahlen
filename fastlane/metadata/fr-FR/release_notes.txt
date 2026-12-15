@@ -1,5 +1,1 @@
-- Gomme : retirez la peinture, jusqu'au papier
-- Trouver une zone à peindre : un bouton vous mène à la prochaine zone pas encore terminée
-- Zoom plus proche : jusqu'à 32× au lieu de 12×
-- 31 nouveaux motifs dans quatre nouvelles collections : Paysages, Saisons, Côtes et plages et Campagne
-- 7 nouveaux bouquets dans Botanique
+- 4 nouveaux motifs dans la collection Hiver douillet : Boule à neige, Roulés à la cannelle, Coin café et Boulangerie d'hiver

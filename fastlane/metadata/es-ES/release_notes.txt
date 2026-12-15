@@ -1,5 +1,1 @@
-- Goma: quita la pintura otra vez, hasta el papel
-- Buscar zona sin pintar: un botón salta a la siguiente zona que aún no está terminada
-- Más zoom: hasta 32× en lugar de 12×
-- 31 dibujos nuevos en cuatro colecciones nuevas: Paisajes, Estaciones, Costas y playas y Vida en el campo
-- 7 ramos de flores nuevos en Botánica
+- 4 dibujos nuevos en la colección Invierno acogedor: Bola de nieve, Rollos de canela, Rincón del café y Panadería de invierno

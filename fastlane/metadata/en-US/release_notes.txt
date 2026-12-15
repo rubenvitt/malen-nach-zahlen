@@ -1,5 +1,1 @@
-- Eraser: take paint away again, right down to the paper
-- Find unpainted area: one button jumps to the next area that isn't finished yet
-- Zoom in closer: up to 32× instead of 12×
-- 31 new pictures in four new collections: Landscapes, Seasons, Coasts & Beaches and Countryside
-- 7 new bouquets in Botanicals
+- 4 new pictures in the Cozy Winter collection: Snow Globe, Cinnamon Rolls, Coffee Corner and Winter Bakery

@@ -1,5 +1,1 @@
-- Borracha: tire a tinta de novo, até o papel
-- Encontrar área sem pintar: um botão leva você à próxima área ainda não terminada
-- Zoom mais próximo: até 32× em vez de 12×
-- 31 desenhos novos em quatro coleções novas: Paisagens, Estações, Costas e praias e Vida no campo
-- 7 buquês novos em Botânica
+- 4 desenhos novos na coleção Inverno aconchegante: Globo de neve, Rolinhos de canela, Cantinho do café e Padaria de inverno
