@@ -16,6 +16,12 @@ struct MotifPack: Identifiable, Sendable {
     }
 
     static let all = [
+        MotifPack("winter", String(localized: "Gemütlicher Winter"), [
+            String(localized: "Schneekugel"),
+            String(localized: "Zimtschnecken"),
+            String(localized: "Kaffeeecke"),
+            String(localized: "Winterbäckerei"),
+        ]),
         MotifPack("wildlife", String(localized: "Wilde Tiere"), [
             String(localized: "Tiger im Dschungel"),
             String(localized: "Hirsch im Morgennebel"),
