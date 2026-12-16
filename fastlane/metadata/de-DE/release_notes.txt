@@ -1,5 +1,1 @@
-- Radiergummi: Nimm Farbe wieder weg, bis aufs Papier
-- Offenes Feld finden: Ein Knopf springt zum nächsten Feld, das noch nicht fertig ist
-- Näher heranzoomen: bis 32-fach statt 12-fach
-- 31 neue Motive in vier neuen Themenpaketen: Landschaften, Jahreszeiten, Küsten & Strände und Landleben
-- 7 neue Blumensträuße in Botanik
+- 4 neue Motive im Paket „Gemütlicher Winter“: Schneekugel, Zimtschnecken, Kaffeeecke und Winterbäckerei

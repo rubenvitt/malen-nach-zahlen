@@ -1,5 +1,1 @@
-- Gomma: togli di nuovo il colore, fino alla carta
-- Trova zona da dipingere: un pulsante porta alla prossima zona non ancora finita
-- Zoom più ravvicinato: fino a 32× invece di 12×
-- 31 nuovi disegni in quattro nuove raccolte: Paesaggi, Stagioni, Coste e spiagge e Campagna
-- 7 nuovi mazzi di fiori in Botanica
+- 4 nuovi disegni nella raccolta Inverno accogliente: Palla di neve, Girelle alla cannella, Angolo caffè e Panetteria d'inverno
