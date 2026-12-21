@@ -22,6 +22,16 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Kaffeeecke"),
             String(localized: "Winterbäckerei"),
         ]),
+        MotifPack("christmas", String(localized: "Weihnachten"), [
+            String(localized: "Weihnachtsdorf im Schnee"),
+            String(localized: "Weihnachtsmann im Schlitten"),
+            String(localized: "Weihnachtsmann am Kamin"),
+            String(localized: "Hütte im Lichterglanz"),
+            String(localized: "Weihnachtsmarkt"),
+            String(localized: "Christbaumkugeln"),
+            String(localized: "Rentier im Winterwald"),
+            String(localized: "Adventskranz"),
+        ]),
         MotifPack("wildlife", String(localized: "Wilde Tiere"), [
             String(localized: "Tiger im Dschungel"),
             String(localized: "Hirsch im Morgennebel"),
@@ -33,6 +43,12 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Tukan im Regenwald"),
             String(localized: "Schneeleopard im Himalaya"),
             String(localized: "Eisvogel am Fluss"),
+            String(localized: "Rotfuchs im Buchenwald"),
+            String(localized: "Eichhörnchen mit Haselnuss"),
+            String(localized: "Braunbär am Fluss"),
+            String(localized: "Löwe in der Savanne"),
+            String(localized: "Blaumeise im Kirschbaum"),
+            String(localized: "Feldhase im Löwenzahn"),
         ]),
         MotifPack("botanical", String(localized: "Botanik"), [
             String(localized: "Paradiesvogelblumen"),
@@ -51,6 +67,7 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Herbststrauß"),
             String(localized: "Flieder im Bauerngarten"),
             String(localized: "Strandstrauß in den Dünen"),
+            String(localized: "Rosenstrauß in der Glasvase"),
         ]),
         MotifPack("landscapes", String(localized: "Landschaften"), [
             String(localized: "Felstürme im Morgenrot"),
@@ -61,6 +78,12 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Canyon im Abendlicht"),
             String(localized: "Reisterrassen im Morgennebel"),
             String(localized: "Wasserfall im Regenwald"),
+            String(localized: "Bergsee im Morgenlicht"),
+            String(localized: "Weg durch den Buchenwald"),
+            String(localized: "Blühende Heide"),
+            String(localized: "Flusstal im Herbst"),
+            String(localized: "Almwiese mit Heustadel"),
+            String(localized: "Fjord im Sommer"),
         ]),
         MotifPack("seasons", String(localized: "Jahreszeiten"), [
             String(localized: "Herbstallee im Nebel"),
@@ -71,6 +94,7 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Mohnfeld im Sommer"),
             String(localized: "Kürbisernte im Herbst"),
             String(localized: "Rotkehlchen im Schnee"),
+            String(localized: "Apfelblüte auf der Wiese"),
         ]),
         MotifPack("coast", String(localized: "Küsten & Strände"), [
             String(localized: "Felsnadeln im Abendrot"),
