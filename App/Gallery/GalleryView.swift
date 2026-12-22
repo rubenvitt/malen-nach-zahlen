@@ -32,15 +32,13 @@ struct GalleryView: View {
                     }
                     .buttonStyle(PressableStyle())
                     .accessibilityIdentifier("newPicture")
-                    ForEach(store.artworks) { meta in
-                        ArtworkCard(meta: meta, image: store.thumbnail(for: meta), isRenaming: renaming == meta.id,
-                                    onRename: { store.rename(meta.id, to: $0); renaming = nil },
-                                    onOpen: { path.append(.paint(meta.id)) })
-                            .contextMenu {
-                                Button("Umbenennen", systemImage: "pencil") { renaming = meta.id }
-                                Button("Neu starten", systemImage: "arrow.counterclockwise") { pending = .restart(meta) }
-                                Button("Löschen", systemImage: "trash", role: .destructive) { pending = .delete(meta) }
-                            }
+                    ForEach(store.artworks.filter { !$0.isComplete }, content: artworkCard)
+                }
+                // Finished pictures get one compact row, so they never push the motifs down.
+                let finished = store.artworks.filter(\.isComplete)
+                if !finished.isEmpty {
+                    shelf(Text("Fertig gemalt"), detail: Text(finished.count.formatted()), cardWidth: 170) {
+                        ForEach(finished, content: artworkCard)
                     }
                 }
                 section("Zum Ausprobieren") {
@@ -48,7 +46,13 @@ struct GalleryView: View {
                         MotifCard(motif: motif) { path.append(.editor(.motif(motif))) }
                     }
                 }
-                ForEach(MotifPack.all) { pack in packRow(pack) }
+                ForEach(MotifPack.all) { pack in
+                    shelf(Text(pack.title), detail: Text("\(pack.motifs.count) Motive"), cardWidth: 230) {
+                        ForEach(pack.motifs) { motif in
+                            MotifCard(motif: motif) { path.append(.editor(.motif(motif))) }
+                        }
+                    }
+                }
             }
             .padding(.horizontal, 32)
             .padding(.vertical, 24)
@@ -106,21 +110,30 @@ struct GalleryView: View {
         }
     }
 
-    /// One pack per row, scrolling sideways.
-    private func packRow(_ pack: MotifPack) -> some View {
+    private func artworkCard(_ meta: ArtworkMeta) -> some View {
+        ArtworkCard(meta: meta, image: store.thumbnail(for: meta), isRenaming: renaming == meta.id,
+                    onRename: { store.rename(meta.id, to: $0); renaming = nil },
+                    onOpen: { path.append(.paint(meta.id)) })
+            .contextMenu {
+                Button("Umbenennen", systemImage: "pencil") { renaming = meta.id }
+                Button("Neu starten", systemImage: "arrow.counterclockwise") { pending = .restart(meta) }
+                Button("Löschen", systemImage: "trash", role: .destructive) { pending = .delete(meta) }
+            }
+    }
+
+    /// One row of cards, scrolling sideways.
+    private func shelf(_ title: Text, detail: Text, cardWidth: CGFloat, @ViewBuilder content: () -> some View) -> some View {
         VStack(alignment: .leading, spacing: 16) {
             HStack(alignment: .firstTextBaseline) {
-                Text(pack.title).font(.rounded(.title2, weight: .bold)).foregroundStyle(Theme.ink)
+                title.font(.rounded(.title2, weight: .bold)).foregroundStyle(Theme.ink)
                     .accessibilityAddTraits(.isHeader)
                 Spacer(minLength: 8)
-                Text("\(pack.motifs.count) Motive").font(.rounded(.subheadline, weight: .medium))
+                detail.font(.rounded(.subheadline, weight: .medium)).monospacedDigit()
                     .foregroundStyle(Theme.softInk)
             }
             ScrollView(.horizontal, showsIndicators: false) {
                 LazyHStack(alignment: .top, spacing: 24) {
-                    ForEach(pack.motifs) { motif in
-                        MotifCard(motif: motif) { path.append(.editor(.motif(motif))) }.frame(width: 230)
-                    }
+                    Group(content: content).frame(width: cardWidth)
                 }
                 .padding(.horizontal, 32)
             }
@@ -239,14 +252,15 @@ private struct ArtworkCard: View {
         Text(meta.title).font(.rounded(.headline)).foregroundStyle(Theme.ink)
     }
 
-    private var progress: some View {
-        HStack(spacing: 8) {
+    /// Finished pictures carry the seal instead.
+    @ViewBuilder private var progress: some View {
+        if !meta.isComplete { HStack(spacing: 8) {
             ProgressRing(progress: meta.progress)
             Text(progressText)
                 .font(.rounded(.subheadline, weight: .medium))
                 .monospacedDigit()
                 .foregroundStyle(Theme.softInk)
-        }
+        } }
     }
 
     private var progressText: String {
