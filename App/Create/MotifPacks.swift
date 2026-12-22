@@ -68,6 +68,9 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Flieder im Bauerngarten"),
             String(localized: "Strandstrauß in den Dünen"),
             String(localized: "Rosenstrauß in der Glasvase"),
+            String(localized: "Tulpen im Emaillekrug"),
+            String(localized: "Dahlienstrauß"),
+            String(localized: "Amaryllis und Tannengrün"),
         ]),
         MotifPack("landscapes", String(localized: "Landschaften"), [
             String(localized: "Felstürme im Morgenrot"),
@@ -95,6 +98,11 @@ struct MotifPack: Identifiable, Sendable {
             String(localized: "Kürbisernte im Herbst"),
             String(localized: "Rotkehlchen im Schnee"),
             String(localized: "Apfelblüte auf der Wiese"),
+            String(localized: "Kirschblütenallee"),
+            String(localized: "Magnolie im Frühling"),
+            String(localized: "Steg am Badesee"),
+            String(localized: "Kornblumen im Weizenfeld"),
+            String(localized: "Gartenweg im Hochsommer"),
         ]),
         MotifPack("coast", String(localized: "Küsten & Strände"), [
             String(localized: "Felsnadeln im Abendrot"),
